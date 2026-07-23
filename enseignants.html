@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Enseignant.e.s</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+	<?php
+session_start();
+
+// Si l'utilisateur n'a pas passé la vérification du mot de passe, rediriger vers la page d'accueil
+if (!isset($_SESSION['auth']) || $_SESSION['auth'] !== true) {
+    header('Location: enseignants.php');
+    exit();
+}
+?>
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="utf-8">
+    <title>Informations sur enseignant.e.s</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenue sur la page des enseignant.e.s</h1>
+    <p>Voici les informations que tu aside demandées...</p>
+</body>
+</html>
+
+	<ul><a href="acces_enseignants.html">Retour page de connexion</a>
+			
+        </ul>
+        <h1>Enseignant.e.s</h1><br>
+        <p>Tu trouveras sur le tableau suivant les informations dont Blaise dispose sur chaque enseignant.e :</p><br>
+
+        <table border="1">
+            <tr>
+                
+                
+				<th rowspan="2"><center>code</center></th>
+				<th rowspan="2"><center>type</center></th>
+				<th rowspan="2"><center>discipline.s</center></th>
+				<th rowspan="2"><center>Résidence</center></th>
+                <th rowspan="2"><center>Tél/WhatsApp</center></th>
+                <th rowspan="2"><center>Courriel</th>
+                <th rowspan="2"><center>Facebook</th>
+                <th rowspan="2"><center>LinkedIn</center></th>
+				<th rowspan="2"><center>Instagram</center></th>
+                <th rowspan="2"><center>tik-tok</center></th>
+               <th rowspan="2"><center>Youtube</center></th>
+               <th rowspan="2"><center>Situation matrimoniale</center></th>
+               <th rowspan="2"><center>Infos complémentaires</center></th>
+            </tr>
+            
+            <tr>
+            
+            </tr>
+			
+						<tr>
+			
+			<td><center>EBIMLAE</center></center></td>
+			<td><center>brut</center></center></td>
+			<td><center>Art Oratoire<br />Éducation Musicale</center></center></td>
+			<td style=background-color:orange><center>Île-de-France</center></center></td>
+			<td style=background-color:red><center></center></center></td>
+			<td title="roubliqueaf@gmail.com" style=background-color:orange><center></center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/anneflore.roublique">EBIMLAE</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/anne-flore-roublique-18b92b60">EBIMLAE</a></center></center></td>
+			<td title="anneflore_rbq" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@anne-floreroublique4152">EBIMLAE</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>comédienne et chanteuseque Blaise a découverte dans <i>Les Mystères de l'Amour</i>.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBPMLAE</center></center></td>
+			<td><center>brut</center></center></td>
+			<td><center>français<br />langues<br />technologie<br />Éducation Musicale</center></center></td>
+			<td style=background-color:orange><center>Paris</center></center></td>
+			<td style=background-color:red><center></center></center></td>
+			<td style=background-color:red><center></center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>champion du <i>Grand Slam</i> et candidat de <i>Mot de Passe</i>.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBLTGHA</center></td>
+			<td><center>brut</center></td>
+			<td><center>technologie</center></td>
+			<td title="8, rue Saint-Maurice, Lyon" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/Mmoiii">EBLTGHA</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a connu au centre de loisirs de son enfance puis au collège.</center></td>
+			
+			</tr>
+			
+		
+			
+			<tr>
+			<td><center>EBIEPPA</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Physique et Sportive</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/paul.ancelefootusonly">EBIEPPA</a></center></td>
+			<td style=background-color:orange><center><a href="fr.linkedin.com/in/paul-ancele-b6a762172">EBIEPPA</a></center></td>
+			<td title="ancele_paul" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/watch?v=CgE9WuBT2Do">EBIEPPA</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>coach sportif au club de Blaise.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBILGSA</center></td>
+			<td><center>brut</center></td>
+			<td><center>langues</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>enfant né en 2009 ou 2010.</center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante d'anglais en 2009-2010 à Philippine Duchesne (Corenc)</center></td>
+			
+			</tr>
+			<tr>
+			<td><center>EBBFRAL</center></td>
+			<td><center>brut</center></td>
+			<td><center>français</center></td>
+			<td title="Aix-en-Provence" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="danslesyeuxdapril@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/groups/autismeencouleurs/posts/dans-les-yeux-d-april-j-aime-beaucoup-sa-chaine-httpsyoutubecomchannelucjxnr5uuy/10160674340258976/">EBBFRAL</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="danslesyeuxdapril" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@danslesyeuxdapril1228">EBBFRAL</a></center></td>
+			<td style=background-color:orange><center>en couple, enfant né en 2022.</center></td>
+			<td style=background-color:green><center>Blaise l'a découverte en visionnant ses vidéos sur l'autisme.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td ><center>EBIMTBA</center></td>
+			<td ><center>brut</center></td>
+			<td ><center>mathématiques</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a découvert vers 2010 en visionnant une vidéo sur le site de <i>l'Étudiant</i>.</center></td>
+			</tr>
+			
+			
+			<tr>
+			<td ><center>EBIPGNB</center></td>
+			<td ><center>brut</center></td>
+			<td ><center>psychologue</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td title="+33 6 43 71 02 08" style=background-color:orange><center></center></td>
+			<td title="bara.noemie.psy@outlook.fr" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>que Blaise a connue en 2025-2026.</center></td>
+			</tr>
+			
+			<tr>
+			<td ><center>EBIPGKB</center></td>
+			<td ><center>brut</center></td>
+			<td ><center>psychologue</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td title="+33 6 19 42 93 37" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>que Blaise a connue en 2025-2026.</center></td>
+			</tr>
+			
+			
+			<tr>
+			<td><center>ESITGJB</center></td>
+			<td><center>Sims</center></td>
+			<td><center>technologie</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant de technologie de 2004 à 2007 au collège des Buclos (Meylan).</center></td>
+			</tr>
+			
+		
+			
+			<tr>
+			<td><center>ESIMTCB</center></td>
+			<td><center>Sims</center></td>
+			<td><center>mathématiques</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de mathématiques de 2008 à 2011 à Philippine Duchesne (Corenc).</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBISVGB</center></td>
+			<td><center>brut</center></td>
+			<td><center>Sciences de la Vie et de la Terre</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de SVT en 2009-2010 à Philippine Duchesne (Corenc).</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLMB</center></td>
+			<td><center>brut</center></td>
+			<td><center>langues<br />Art Oratoire</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/marie.brial.5">EBIMLMB</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/watch?v=-HcRrJDJqCE">EBIMLMB</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante d'anglais en 2008-2009 à Philippine Duchesne (Corenc).</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>ESIEPSB</center></td>
+			<td><center>Sims</center></td>
+			<td><center>Éducation Physique et Sportive</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante d'Éducation Physique et Sportive de 2007 à 2009 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBGMLSB</center></td>
+			<td><center>brut</center></td>
+			<td><center>logopède<br />français<br />Art Oratoire<br />Éducation Musicale</center></td>
+			<td title="Grenoble" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/sbrignoneraulin">EBGMLSB</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="sylviebrignone" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>logopède que Blaise a eue de 2007 à 2011 à Grenoble.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBEAOPB</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire</center></td>
+			<td title="862, route Joseph Coynel
+			Engins" style=background-color:orange><center></center></td>
+			<td title="+33 6 77 98 86 85
+			ou +33 7 82 65 04 56" style=background-color:orange><center></center></td>
+			<td title="paskou@hotmail.fr" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/pascal.buis">EBEAOPB</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/@pascalbuis6764">EBEAOPB</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise a fait un stage d'improvisation avec lui en mai 2023 à improvisation France (Trappes).</center></td>
+			</tr>
+			
+			
+			<tr>
+			<td><center>ESIPHJB</center></td>
+			<td><center>Sims</center></td>
+			<td><center>philosophie</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>enseignant la philosophie à Philippine Duchesne. Blaise ne l'a pas eu comme enseignant mais était celui de l'autre classe de terminale S mais a corrigé sa copie au bac blanc.</center></td>
+			</tr>
+			
+			
+			
+			
+			
+			
+			<tr>
+			<td><center>EBGSVBC</center></td>
+			<td><center>brut</center></td>
+			<td><center>Sciences de la Vie et de la Terre</center></td>
+			<td title="14, avenue Albert Premier de Belgique<br />Grenoble" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/berengere.caddeo">EBGSVBC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>mariée</center></td>
+			<td style=background-color:green><center>élève dans la classe de Blaise de 2009 à 2011 à Philippine Duchesne, Corenc. Son père était enseignant de SVT dans le même lycée. Elle serait aujourd'hui pharmacienne à Grenoble.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBVPCSC</center></td>
+			<td><center>brut</center></td>
+			<td><center>physique-chimie</center></td>
+			<td title="Vallon Pont d'Arc" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/sandie.calamel">EBVPCSC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@sandiecalamel">EBVPCSC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>mariée, un fils</center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de physique-chimie en 2011-2012 au lycée Jules Froment (Aubenas).</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBVPTMC</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tou.te.s petit.e.s</center></td>
+			<td title="Versailles" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/marine-carmier-45a563177">EBVPTMC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple avec Steeven<br />mère de Matthieu depuis le 9 janvier 2024, deuxième fils né fin 2025.</center></td>
+			<td style=background-color:green><center>petite-cousine de Blaise (première fille de OHPC).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBHEFPC</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Financière</center></td>
+			<td title="10, rue de Mulhouse
+			Houilles" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/priscilla-carmier-finance-tax">EBHEFPC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>femme de OHPC<br />mère d'EBVPTMC et de Pauline</center></td>
+			<td style=background-color:green><center>femme de OHPC (cousin paternel de Blaise).</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIAOJC</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td title="+33 6 61 23 53 44" style=background-color:orange><center></center></td>
+			<td title="jeanbaptistechauvin@me.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/jbchauvin?comment_id=Y29tbWVudDo3ODA0NzE1Nzc5MDA5NjNfNzgyNzA5MDU0MTYwNTYz">JB Chauvin</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>(ex-) président d'Improvisation France à Trappes.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBGEPGC</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Physique et Sportive</center></td>
+			<td title="7, chemin de Gordes
+			Grenoble" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/chichignoud.guillaume">EBGEPGC</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple avec Tiphaine Guérin.</center></td>
+			<td style=background-color:green><center>élève à Philippine Duchesne avec qui Blaise partageait des moments conviviaux vers 2009.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBITGVG</center></td>
+			<td><center>brut</center></td>
+			<td><center>Technologie</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>ancien élève à Geodata en même temps que Blaise, a travaillé dans les services de l'IGN avant d'être enseignant au Département Informatique.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLCE</center></td>
+			<td><center>brut</center></td>
+			<td><center>philosophie<br />mathématiques<br />physique<br />Arts Plastiques <br />architecture (en BUT)</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="bycoraliee" style=background-color:green><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@bycoraliee">EBIMLCE</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@bycoraliee">EBIMLCE</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a repérée sur tik-tok, Instagram et Youtube. Diplômée de l'ENSA (Champs-sur-Marne) en 2023.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBGMLBC</center></td>
+			<td><center>brut</center></td>
+			<td><center>neuropsychologue<br />psychologue scolaire</center></td>
+			<td title="Grenoble" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="b.coupechouxgmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>neuropsychologue que Blaise a eue à Grenoble en 2010.</center></td>
+			</tr>
+
+			
+			<tr>
+			<td><center>EBIFRMC</center></td>
+			<td><center>brut</center></td>
+			<td><center>français</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de français en 2008-2009 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESISVDV</center></td>
+			<td><center>Sims</center></td>
+			<td><center>Sciences de la vie et de la Terre</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de Sciences de la Vie et de la Terre en 2006-2007 au collège des Buclos (Meylan).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESMFRMD</center></td>
+			<td><center>Sims</center></td>
+			<td><center>français</center></td>
+			<td title="4, rue Grange
+			Meylan" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100005167156331">ESMFRMD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de français en 2009-2010 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESIMTAD</center></td>
+			<td><center>Sims</center></td>
+			<td><center>mathématiques</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/alexandre.decombes">ESIMTAD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@alexandredescombe3">ESIMTAD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant de mathématiques en 2007-2008 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBSDRHD</center></td>
+			<td><center>brut</center></td>
+			<td><center>Direction</center></td>
+			<td title="Saint-Cloud" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="desmet.helene@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/helene-desmet-a2b0608">EBSDRHD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple. Enfant né en 2021.</center></td>
+			<td style=background-color:green><center>connaissance de Blaise rencontrée en 2013 avec des personnes autistes. A été directrice du campus de Neuilly-sur-Seine.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIAOJD</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td title="+33 6 63 53 89 81" style=background-color:orange><center></center></td>
+			<td title="edithea.francophone@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/J.de.Triolet">EBIAOJD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="jalendetriolet" style=background-color:orange><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@jalendetriolet">EBIAOJD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Président de l'école de théâtre et d'improvisation Édithéa où Blaise était en 2017-2018.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBCPHDD</center></td>
+			<td><center>brut</center></td>
+			<td><center>philosophie</center></td>
+			<td title="3, chemin du Rénévier
+			Corenc" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/diane.devilloutreys">EBCPHDD</a></center></td>
+			<td style=background-color:orange><center><a href="https://www.linkedin.com/authwall?trk=gf&trkInfo=AQG-ykVXz7JBAwAAAZXjV-wox6WXqV3CWw3ckuYGHFLmJGDgMkOUqLDEefz50BdzhQ8-djngQ1Rjj-gXX3LLUickbpWIC3HxaQnYm2NJ2ZjAT0zyUq8amdjrl7f_ImrF8s_KIPg=&original_referer=https://www.ecosia.org/&sessionRedirect=https%3A%2F%2Ffr.linkedin.com%2Fin%2Fdiane-de-villoutreys-800146276">EBCPHDD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@dianedevilloutrey">EBCPHDD</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>fille née vers 2007</center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de philosophie en 2010-2011 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>ESIMTDP</center></td>
+			<td><center>Sims</center></td>
+			<td><center>mathématiques</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante de mathématiques de 2003 à 2007 au collège des Buclos (Meylan).<br />Elle préparait également à l'ASSR (Attestation Scolaire de Sécurité Routière).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESAPCJD</center></td>
+			<td><center>Sims</center></td>
+			<td><center>physique-chimie</center></td>
+			<td title="Allevard'" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>marié en 2009</center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant de physique-chimie de 2008 à 2010 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBNMLEM</center></td>
+			<td><center>brut</center></td>
+			<td><center>mathématiques<br />physique-chimie</center></td>
+			<td title="Noisy-le-Grand" style=background-color:orange><center></center></td>
+			<td title="+33 7 82 85 99 32" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a fait de l'improvisation théâtrale avec Blaise en 2023-2024 chez les 1Probables (Noisy-le-Grand). Aurait intégré une classe préparatoire après l'obtention de son baccalauréat.</center></td>
+			
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>ESLCEFF</center></td>
+			<td><center>Sims</center></td>
+			<td><center>Conseiller Principal d'Éducation</center></td>
+			<td title="La Pierre" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/fred.fantelli">ESLCEFF</a></center></td>
+			<td style=background-color:orange><center><a href="fr.linkedin.com/in/frédéric-fantelli-1469b27b">ESLCEFF</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>marié<br />Ses enfants sont adultes/diplômé.e.s.</center></td>
+			<td style=background-color:green><center>était le Conseiller Principal d'Éducation à Philippine Duchesne (Corenc), lorsque Blaise y était scolarisé de 2007 à 2011.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBVRSJF</center></td>
+			<td><center>brut</center></td>
+			<td><center>restauration scolaire</center></td>
+			<td title="Villejuif" style=background-color:orange><center></center></td>
+			<td title="+33 6 99 50 64 83" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/jeanmarie.fassinou.31">EBVRSJF</a></center></td>
+			<td style=background-color:orange><center>Jean Marie Fassinou</center></td>
+			<td title="jeanmariefassinou" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@jeanmariefassinou">EBVRSJF</a></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/@jeanmariefassinou3237">EBVRSJF/a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>travaillait dans un restaurant à Paris XIII<sup>ème</sup> puis à Ivry-sur-Seine.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBSMLEF</center></td>
+			<td><center>brut</center></td>
+			<td><center>Initiation au Droit<br />Art Oratoire</center></td>
+			<td title="Sceaux" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/elou.fa">EBSMLEF</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/posts/eleonore-favero-agostini_avocate-confraternit%C3%A9-womenempowerment-activity-7031213330111307776-Ll_K">EBSMLEF</a></center></td>
+			<td title="elou.fa" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/watch?v=eKap-XlAQSY">vidéo dans laquelle elle apparaît</a></center></td>
+			<td style=background-color:orange><center>mariée</center></td>
+			<td style=background-color:green><center>Blaise l'a connue dans le cadre de spectacles d'improvisation de la LUDI-IDF et des Kontrefaçons à Paris.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBBPTSF</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tou.te.s petit.e.s</center></td>
+			<td title="Bordeaux" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100087498291293">EBBPTSF</a></center></td>
+			<td style=background-color:green><center><a href="fr.linkedin.com/in/solène-feig">EBBPTSF</a></center></td>
+			<td title="solenefeig" style=background-color:green><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@solenefeig">EBBPTSF</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@solenefeig">EBBPTSF</a></center></td>
+			<td style=background-color:orange><center>1 fille</center></td>
+			<td style=background-color:green><center>Blaise l'a découverte sur Youtube et sur son podcast. Elle est indépendante, multipotentielle.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBNMLCF</center></td>
+			<td><center>brut</center></td>
+			<td><center>physique-chimie<br />technologie<br />Art Oratoire</center></td>
+			<td title="Nantes" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/cl%C3%A9ment-ferchaud-aaa6427">EBNMLCF</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>marié à EBNMLNT, auraient adopté un enfant en 2020</center></td>
+			<td style=background-color:green><center>Blaise connu dans le cadre de l'improvisation à Paris (Les Malades de l'Imaginaire, LUDI-IDF, les Kontrefaçons, The Chimp).</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIEMXF</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Musicale</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Professeur de batterie à Michel Musique, Grenoble, que Blaise avait de 2004 à 2006.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBGMLAF</center></td>
+			<td><center>brut</center></td>
+			<td><center>infirmier scolaire<br />Éducation Physique et Sportive</center></td>
+			<td title="Grenoble" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/alexis.frumy">EBGMLAF</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@frumyalexvis">EBGMLAF</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Était scolarisé à Philippine Duchesne (Corenc) en 2010-2011, avait les mêmes cours d'espagnol que Blaise.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBGMLVG</center></td>
+			<td><center>brut</center></td>
+			<td><center>Sciences de la Vie et de la Terre<br />Art Oratoire</center></td>
+			<td title="50, avenue Roger Salengro
+			Gagny" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="violaine.garcia.fernandez@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/Viou42">EBGMLVG</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="viougf" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple avec Kévin<br />Arsène né en 2012<br />Lucille née en 2014.</center></td>
+			<td style=background-color:green><center>grâce à qui Blaise a commencé l'improvisation théâtrale en 2014.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBSCRJG</center></td>
+			<td><center>brut</center></td>
+			<td><center>coréen</center></td>
+			<td style=background-color:orange><center>Séoul</center></td>
+			<td title="+82 10 03 84 104 26" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="jordan_trf" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/@jordangraidia">EBSCRJG</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>contact privilégié pendant le voyage de Blaise en Corée du Sud en mai 2024.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBMEMEH</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Musicale</center></td>
+			<td style=background-color:orange><center>Miami</center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="contact.elenahurstel@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/elena.hurstel.coach">EBMEMEH</a></center></td>
+			<td style=background-color:green><center><a href="https://www.linkedin.com/in/elena-hurstel-34b857a2">EBMEMEH</a></center></td>
+			<td title="elena.hurstel" style=background-color:green><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@elena.hurstel">EBMEMEH</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@ElenaHurstelCoachVocal">EBMEMEH</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>coach et mentore vocale dont Blaise a suivi l'accompagnemebnt Phénix en 2023.</center></td>
+			
+			</tr>
+
+
+			<tr>
+			<td><center>EBAAOAJ</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire<br />Éducation Musicale</center></td>
+			<td title="Angers" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/ac.julienneh">EBAAOAJ</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/anne-c%C3%A9cile-julienne">EBAAOAJ</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/watch?v=fJX1gXxYClQ">vidéo dans laquelle Anne-Cécile Julienne apparaît</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a connue dans le cadre de l'improviation à Paris (Enfants Gâtés, Les Malades de l'Imaginaire).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBSCRKM</center></td>
+			<td><center>brut</center></td>
+			<td><center>coréen</center></td>
+			<td style=background-color:orange><center>Séoul</center></td>
+			<td title="+82 10 4082 0537" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>mille mercis pour son accueil à Blaise lors de son arrivée à Séoul et tous ses précieux conseils pour le voyage.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIEPRK</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Physique et Sportive</center></td>
+			<td title="Chelles" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/raphael.koctas">EBIEPRK</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="raphaelkocktas" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>coach sportif au club de Blaise.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIMPAL</center></td>
+			<td><center>brut</center></td>
+			<td><center>médecin-psychiatre</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/antoine-langlois-3b0840a6?trk=people-guest_people_search-card">EBIMPAL</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu lors de deux entreitens à l'Antenne Adolescent à Grenoble en 2006. Il aurait déménagé en Île-de-France depuis.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLLA</center></td>
+			<td><center>brut</center></td>
+			<td><center>philosophie<br />Éducation Physique et Sportive</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="inparislaura@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="laurainparis__" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="Laura in Paris" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a découverte à travers ses vidéos Youtube.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIAPLS</center></td>
+			<td><center>brut</center></td>
+			<td><center>Arts Plastiques</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@louizeartsplastiques">EBIAPLS</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>découverte sur Youtube.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBATGDM</center></td>
+			<td><center>brut</center></td>
+			<td><center>technologie</center></td>
+			<td title="21, rue Robert Doisneau
+			Acigné" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100010566397450&sk=friends">EBATGDM</a></center></td>
+			<td style=background-color:red><center></td>
+			<td title="dodo.cyclo35" style=background-color:orange><center><a href="https://www.instagram.com/dodo.cyclo35/"></a></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@dorotheemadec">EBATGDM</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a connue à un brunch d'autistes juste avant qu'elle ne quitte Paris pour Rennes.</center></td>
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIBEJM</center></td>
+			<td><center>brut</center></td>
+			<td><center>Bien-Être</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></td>
+			<td title="jademargot" style=background-color:green><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@jademargot_">EBIBEJM</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td><td style=background-color:green><center>découverte sur tik-tok.</center></td>
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>EBTPTLM</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tou.te.s petit.e.s</center></td>
+			<td title="Tarbes" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=100074652397469">EBTPTLM</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/laetitia-moliner-b064076a">EBTPTLM</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@laetitiamoliner">EBTPTLM</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>enfants</center></td>
+			<td style=background-color:green><center>collaboratrice d'Éléna Hurstel.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLAM</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire</center></td>
+			<td title="Noisy-le-Grand" style=background-color:orange><center></center></td>
+			<td title="+33 7 60 41 47 29" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple</center></td>
+			<td style=background-color:green><center>était la vice présidente des 1Probables (improvisation Noisy-le-G<sup>d</sup>) vers 2023. Serait née le 16/01/2002.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBBLGEM</center></td>
+			<td><center>brut</center></td>
+			<td><center>langues</center></td>
+			<td title="Berliner Allee
+			Berlin" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="Eve Müller" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple avec Éric</center></td>
+			<td style=background-color:green><center>a hébergé (Airbnb) Blaise lorsqu'il est venu visiter Berlin du 10 au 13 février 2019.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBITGMN</center></td>
+			<td><center>brut</center></td>
+			<td><center>technologie</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/mathieunebra">EBITGMN</a></center></td>
+			<td title="m_nebra" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://youtube.com/@MatthieuNebra">EBITGMN</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise a suivi ses cours de programmation sur Open Classrooms.</center></td>
+			
+			</tr>
+			
+			
+			
+			
+			<tr>
+			<td><center>EBIMLLP</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Musicale<br />Art Oratoire</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/leapaciofficiel">EBIMLLP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="leapaciofficiel"  style=background-color:orange><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@leapaciofficiel">EBIMLLP</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/channel/UCoHwisHb57mjyyNz5pLB8tg">EBIMLLP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>chanteuse. A eu une brève formation théâtrale pendant son adolescence.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESIFRBP</center></td>
+			<td><center>Sims</center></td>
+			<td><center>français</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/brigitte.palluel">ESIFRBP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignante de français et de latin de 2003  2007 au collège des Buclos (Meylan).</center></td>
+			
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>ESILGDP</center></td>
+			<td><center>Sims</center></td>
+			<td><center>langues</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant d'anglais en 2007-2008 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>EBMHGAP</center></td>
+			<td><center>brut</center></td>
+			<td><center>Histoire-Géographie-Éducation Civique et Morale</center></td>
+			<td title="48, avenue des Sept Laux
+			Meylan" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>enfant né en 2009 ou 2010.</center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante d'Histoire-Géographie-Éducation Civique et Morale en 2008-2009 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBATPEP</center></td>
+			<td><center>brut</center></td>
+			<td><center>technicien préparation Travaux Pratiques en physique-chimie</center></td>
+			<td style=background-color:orange><center>Aubergenville</center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="eddy.perret@hotmail.fr" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/eddy.perret">EBATPEP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>ex-ami de Blaise connu dans le cadre d'une asociation sur l'autisme.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIDRAP</center></td>
+			<td><center>brut</center></td>
+			<td><center>Direction</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/antoine.pinte">EBIDRAP</a></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/antoinepinte">EBIDRAP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple</center></td>
+			<td style=background-color:green><center>a été l'enseignant de Traitement d'Images et de photogrammétrie de Blaise en 2013-2014 à Géodata, Champs-sur-Marne)</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIHGJP</center></td>
+			<td><center>brut</center></td>
+			<td><center>Histoire-Géographie-Éducation Civique et Morale</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/julien.piro">EBIHGJP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a été l'enseignant d'Histoire-Géographie-Éducation Civique et Morale de Blaise en 2009-2010 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESSHGVP</center></td>
+			<td><center>Sims</center></td>
+			<td><center>Histoire-Géographie-Éducation Civique et Morale</center></td>
+			<td title="Saint-Martin-le-Vinoux" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/veronique-podio-8a30956a">ESSHGVP</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a été l'enseignante d'Histoire-Géographie-Éducation Civique et Morale de Blaise en 2010-2011 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESALGPR</center></td>
+			<td><center>Sims</center></td>
+			<td><center>langues</center></td>
+			<td title="Aubenas" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>enfant né.e vers 2009</center></td>
+			<td style=background-color:green><center>a été l'enseignante d'espagnol de Blaise en 2011-2012 au lycée Jules Froment (Aubenas).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBLSRYR</center></td>
+			<td><center>brut</center></td>
+			<td><center>moniteur d'auto-école</center></td>
+			<td title="446 chemin de la Bayette
+			Le  Touvet" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/yves-ravix-60706090?trk=people-guest_people_search-card">EBLSRYR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>était le moniteur d'auto-école de Blaise de 2008 à 2010 : auto-école du Grésivaudan (Meylan).</center></td>
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>EBAPTIR</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tou.te.s petit.e.s</center></td>
+			<td title="Ambérieu-en-Bugey ou Lyon" style=background-color:orange><center></center></td>
+			<td title="+33 6 52 85 33 69" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/inès-rivat-060870154">EBAPTIR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>propriétaire ou hôtesse de l'appartement dans lequel Blaise a séjourné du 15 au 18 août 2024 à Ambérieu-en-Bugey.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBNRSRG</center></td>
+			<td><center>brut</center></td>
+			<td><center>restauration scolaire</center></td>
+			<td title="Neuilly-Plaisance" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>était le serveur d'un des restauants préférés de Blaise en Île-de-France.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBIIDSR</center></td>
+			<td><center>brut</center></td>
+			<td><center>Initiation au Droit</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/st%C3%A9phane-robert-gary-543934100">EBIIDSR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>avocat d'Elena Hurstel dont Blaise a indirectement eu affaire dans le cadre d'un litige.</center></td>
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBSAPSR</center></td>
+			<td><center>brut</center></td>
+			<td><center>Arts Plastiques</center></td>
+			<td title="Strasbourg" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>découverte sur Youtube.</center></td>
+			</tr>
+			
+			<tr>
+			<td><center>EBMDTMR</center></td>
+			<td><center>brut</center></td>
+			<td><center>chirurgien-dentiste</center></td>
+			<td title="22bis rue Ernest Michel
+			Montpellier" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://es.linkedin.com/in/rodet-margaux-59656ba9">EBMDTMR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@margaux.rodet">EBMDTMR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>élève et déléguée dans la classe de Blaise en 2010-2011 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBAMLBR</center></td>
+			<td><center>brut</center></td>
+			<td><center>Histoire<br />Arts Plastiques<br />Éducation Musicale</center></td>
+			<td title="Athènes" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="bastien.rueff@gmail.com" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/bastientoufik.rueff">EBAMLBR</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/bastien-rueff-33b29675">EBAMLBR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/watch?v=F9ZA9uJhHwc">EBAMLBR</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>était à l'école de musique et dans la classe de sixième de Blaise en 2003-2004 au collège des Buclos (Meylan).</center></td>
+			
+			</tr>
+			
+			
+			
+			<tr>
+			<td><center>ESVPCDS</center></td>
+			<td><center>Sims</center></td>
+			<td><center>physique-chimie</center></td>
+			<td title="Chemin Couranede
+			Vesseaux" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>enseignant de spécialité physique-chimie de Blaise en 2011-2012 au lycée Jules Froment (Aubenas).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIAOSH</center></td>
+			<td><center>brut</center></td>
+			<td><center>Art Oratoire</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="severinesainthubert@yahoo.fr" style=background-color:orange><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/severine.s.hubert">Séverine S Hubert</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="hubertseverine" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a suivi avec Blaise le stage de formateurs à Improvisation Trappes du 18 au 20 mai 2023, animé par Jean-Baptiste Chauvin.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBMTGGS</center></td>
+			<td><center>brut</center></td>
+			<td><center>technologie</center></td>
+			<td title="14, allée du Pré Blanc
+			Meylan" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center<a href="https://fr.linkedin.com/in/schwingg">EBMTGGS</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>ancien ami de Blaise durant leur enfance et adolescence dans le quartier des Buclos (Meylan).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESIMLMS</center></td>
+			<td><center>Sims</center></td>
+			<td><center>français<br />Art Oratoire</center></td>
+			<td title="Meylan" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu en 2008 comme enseignante de français à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBGMLWS</center></td>
+			<td><center>brut</center></td>
+			<td><center>Initiation au Droit<br />langues</center></td>
+			<td title="Hyacinthstraat
+			Groningen" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://nl.linkedin.com/in/wietekestrating">EBGMLWS</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a hébergé Blaise lors de son séjour du 15 au 17 février 2019.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIEMJS</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Musicale</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>a enseigné les percussions/la batterie à Blaise de 1999 à 2004 au CEMVM, Meylan.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLDT</center></td>
+			<td><center>brut</center></td>
+			<td><center>français<br />langues<br />mathématiques</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>eden couple avec Jérôme Tabet</center></td>
+			<td style=background-color:green><center>un des génies autistes les plus connus. Synesthète, il a su réciter 22 000 décimales de pi et apprendre l'islandais en une semaine.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBDEMOT</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Musicale</center></td>
+			<td title="4, rue de l'Église
+			Doubs" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/profile.php?id=1065811417">EBDEMOT</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="ornellatempestaofficiel" style=background-color:green><center></center></td>
+			<td style=background-color:green><center><a href="https://www.tiktok.com/@ornellatempestaoff">EBDEMOT</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@ornellatempesta">EBDEMOT</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>chanteuse et enseignante d'Éducation Musicale</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBLPGMT</center></td>
+			<td><center>brut</center></td>
+			<td><center>psychologue</center></td>
+			<td title="Lyon" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="psy_thelisson" style=background-color:green><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/@marionthelisson">EBLPGMT</a></center></td>
+			<td style=background-color:orange><center>mariée, fille née en 2024 ou 2025</center></td>
+			<td style=background-color:green><center>psychologue découverte sur Youtube.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>ESSPHJT</center></td>
+			<td><center>Sims</center></td>
+			<td><center>philosophie</center></td>
+			<td title="S<sup>t</sup>-Sernin" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>enseignante de philosophie que Blaise a eue en 2011-2012 au lycée Jules Froment, Aubenas. Aurait été adjointe au maire de S<sup>t</sup>-Sernin.</center></td>
+			
+			</tr>
+
+			
+			<tr>
+			<td><center>EBNMLNT</center></td>
+			<td><center>brut</center></td>
+			<td><center>logopède<br />Éducation Musicale<br />Art Oratoire</center></td>
+			<td title="Nantes" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td title="uneprunedesbois" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>mariée à EBNMLCF, 1 enfant adopté en 2020.</center></td>
+			<td style=background-color:green><center>rencontrée dans le cadre de l'improvisation : The Chimp, les Kontrefaçons ; LUDI-IDF, les Malades de l'Imaginaire.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBNEFST</center></td>
+			<td><center>brut</center></td>
+			<td><center>Éducation Financière</center></td>
+			<td style=background-color:orange><center>Nouvelle-Aquitaine</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/stephaniethomaswebagency">EBNEFST</a></center></td>
+			<td title="stef_zen_et_ancree" style=background-color:green><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@stefcompare">EBNEFST</a></center></td>
+			<td style=background-color:green><center><a href="https://www.youtube.com/channel/UCXYf81Fs-Hr3KE-yWMe0GMg">EBNEFST</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>découverte sur Youtube. Conseils très précieux  pour choisir ses banques et gérer ses comptes et finances.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBCMLMT</center></td>
+			<td><center>brut</center></td>
+			<td><center>Mathématiques<br />Physique-Chimie<br />Arts Plastiques</center></td>
+			<td title="3, avenue de la Paix
+			Corenc" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/maximin.troussier">EBCMLMT</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/maximin-troussier-00955a140">EBCMLMT</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.youtube.com/watch?v=MBQ8ljK2Skk">EBCMLMT</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>élève dans la classe de 1<sup>ère</sup> de Blaise en 2008-2009.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBBMTJV</center></td>
+			<td><center>brut</center></td>
+			<td><center>mathématiques</center></td>
+			<td title="Quartier Petit Brahic
+			Banne" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant de mathématiques en 2011-2012 au lycée Jules Froment (Aubenas).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBPDRPV</center></td>
+			<td><center>brut</center></td>
+			<td><center>Direction</center></td>
+			<td title="Prévessins-Moëns" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/pierre-valentin-cern">EBPDRPV</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>marié, enfants.</center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme enseignant de topométrie en 2012-2013 à Géodata (Champs-sur-Marne).</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBIHGAV</center></td>
+			<td><center>brut</center></td>
+			<td><center>Histoire-Géographie-Éducation Civique et Morale</center></td>
+			<td title="Isère" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/annedominique.vallin">EBIHGAV</a></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/anne-dominique-vallin-a7113b81">EBIHGAV</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@annedominiquevall">EBIHGAV</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eue comme enseignante d'Histoire-Géographie-Éducation Civique et Morale en 2007-2008 à Philippine Duchesne (Corenc).</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBIDTAV</center></td>
+			<td><center>brut</center></td>
+			<td><center>chirurgien-dentiste</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>Blaise l'a eu comme chirurgien-dentiste à Paris XIII<sup>ème</sup> en 2015-2018.</center></td>
+			
+			</tr>
+			
+			<tr>
+			<td><center>EBSCRMV</center></td>
+			<td><center>brut</center></td>
+			<td><center>coréen</center></td>
+			<td style=background-color:orange><center>Séoul</center></td>
+			<td title="+82 10 8386 2094" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.facebook.com/maud.vaucher">EBSCRMV</a></center></td>
+			<td style=background-color:green><center><a href="https://kr.linkedin.com/in/maud-vaucher-6b36b0b5">EBSCRMV</a></center></td>
+			<td title="maudvaucher" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center>contact de Blaise dans le cadre de son voyage en Corée du Sud en mai 2024.</center></td>
+			
+			</tr>
+			
+			
+			<tr>
+			<td><center>EBAMLNV</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tout.e.s petit.e.s<br />Arts Plastiques<br />Art Oratoire</center></td>
+			<td title="Albertville" style=background-color:orange><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:green><center><a href="https://fr.linkedin.com/in/noëmie-varciat-74232666">EBAMLNV</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://www.tiktok.com/@noemievct">EBAMLNV</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>enfant né.e en 2020</center></td>
+			<td style=background-color:green><center>élève du lycée de Blaise de 2007 à 2010 quoiqu'ils n'aient pas été dans la même classe.</center><td>
+			</tr>
+			
+			<tr>
+			<td><center>EBIMLAW</center></td>
+			<td><center>brut</center></td>
+			<td><center>les tou.te.s petit.e.s<br />Éducation Musicale<br />technologie</center></td>
+			<td style=background-color:orange><center>Île-de-France</center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center><a href="https://fr.linkedin.com/in/anthony-wiart-178358a5">EBIMLAW</a></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:red><center></center></td>
+			<td style=background-color:orange><center>en couple<br />fils nés en 2021 et 2024.</center></td>
+			<td style=background-color:green><center>travaille dans la même entreprise que Blaise. Est également issu de Géodata.</center></td>
+			
+			</tr>
+			
+
+			
+			</table><br />
+
+        <p>Le code couleur est :</p>
+        <ul>
+            <li><span style="color: red;">_rouge :</span> aucune information</li>
+            <li><span style="color: orange;">_orange :</span> informations à vérifier</li>
+            <li><span style="color: green;">_vert :</span> informations certifiées</li>
+        </ul>
+		<ul><a href="acces_enseignants.html">Retour page de connexion</a>
+		
+			
+        </ul>
+    </main>
+</body>
+</html>

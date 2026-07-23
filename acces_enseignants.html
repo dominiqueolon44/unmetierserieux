@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de Connexion</title>
+    <script>
+        function checkPassword() {
+            var inputPassword = document.getElementById("password").value;
+            var correctPassword = "unmetierserieux";
+            
+            if (inputPassword === correctPassword) {
+                // Rediriger vers la page enseignants.html
+                window.location.href = "enseignants.html";
+            } else {
+                // Afficher un message d'erreur
+                document.getElementById("error").innerText = "Mot de passe incorrect. Veuillez réessayer.";
+            }
+        }
+    </script>
+</head>
+<body>
+<a href="corpsenseignant.html">retour vers corps enseignant</a>
+	
+	
+	</ul>
+    <h2>Connexion</h2>
+    <form onsubmit="event.preventDefault(); checkPassword();">
+        <label for="password">Mot de passe :</label>
+        <input type="password" id="password" required>
+        <button type="submit">Se connecter</button>
+    </form>
+    <p id="error" style="color: red;"></p>
+</body>
+</html>
